@@ -1,5 +1,4 @@
 ## Bot commands to be set in [@BotFather](https://telegram.me/BotFather)
-
 ```
 mirror - Mirror
 zipmirror - Mirror and upload as zip
@@ -42,10 +41,8 @@ wayback - Internet archive
 shell - Run commands in Shell
 restart - Restart the Bot
 stats - Bot Usage Stats
-usage - Heroku app usage
 ping - Ping the Bot
 help - All cmds with description
-
 ```
 ------
 
@@ -93,7 +90,6 @@ help - All cmds with description
 - Copy your database url, and fill `DATABASE_URL` variable with it
 
 ------
-
 ## Multi Search IDs
 To use list from multi TD/folder. Run driveid.py in your terminal and follow it. It will generate **list_drives.txt** file or u can simply create `list_drives.txt` file in working directory and fill it, check below format:
 ```
@@ -107,6 +103,26 @@ TD1 root https://example.dev
 TD2 0AO1JDB1t3i5jUk9PVA https://example.dev
 ```
 -----
+## Multi Category IDs
+![category](https://graph.org/file/895a5d64635de4e15d792.png)
+
+To use upload in category wise TD/folder. Run driveid.py in your terminal and follow it. It will generate **drive_folder** file than rename it to `categories.txt` or u can simply create
+`categories.txt` file in working directory and fill it, check below format:
+```
+categoryName folderID/tdID IndexLink(if available)
+categoryName folderID/tdID IndexLink(if available)
+```
+Example:
+```
+Root mzDBh1jb8h_mu8pFQ https://example.dev/0:
+Movies 1JqLWe21kmzDBh1jb8h_mu8pFQzfbN8t1 https://example.dev/0:/movies
+Series 3wdwd1kmzDBh1jb8h_mfsfwQzfbN8t1 https://example.dev/0:/series
+```
+Now when you use /mirror or /clone cmd, you will see category options. Using that u can upload files categorywise in TD/Folder.
+
+```
+Each User also create its own Category Wise Td/Folder by user setting command in bot
+```
 
 ## Yt-dlp and Aria2c Authentication Using .netrc File
 For using your premium accounts in yt-dlp or for protected Index Links, create .netrc file according to following format:
@@ -162,42 +178,3 @@ To Clone or Leech gdtot link follow these steps:
    NGxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxWdSVT0%3D
    ```
 4. From this you have to paste value for **CRYPT** in config.env file.
-
-
-## Unified Cookies
-To Clone or Leech AppDrive, DriveApp, GDFlix, DriveBit, DriveLinks, DriveSharer, DriveAce, DrivePro link follow these steps:
-1. Login/Register to [AppDrive](https://appdrive.in/).
-   Login/Register to [DriveApp](https://driveapp.in/).
-   Login/Register to [GDFlix](https://gdflix.pro/).
-   Login/Register to [DriveBit](https://drivebit.in/).
-   Login/Register to [DriveLinks](https://drivelinks.in/).
-   Login/Register to [DriveSharer](https://drivesharer.in/).
-   Login/Register to [DriveAce](https://driveace.in/).
-   Login/Register to [DrivePro](https://drivepro.in/).
-
-2. Copy this script and paste it in browser address bar.
-   - **Note**: After pasting it check at the beginning of the script in broswer address bar if `javascript:` exists or not, if not so write it as shown below.
-   ```javascript
-   javascript:(function () {
-    const input = document.createElement('input');
-    COOKIE = JSON.parse(JSON.stringify({cookie : document.cookie}));
-    input.value = COOKIE['cookie'].split('crypt=')[1];
-    document.body.appendChild(input);
-    input.focus();
-    input.select();
-    var result = document.execCommand('copy');
-    document.body.removeChild(input);
-     if(result)
-       alert('Crypt copied to clipboard');
-     else
-       prompt('Failed to copy Crypt. Manually copy below Crypt\n\n', input.value);
-   })();
-   ```
-   - After pressing enter your browser will prompt a alert.
-3. Now you'll get Crypt value in your clipboard
-   ```
-   NGxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxWdSVT0%3D
-   ```
-4. From this you have to paste value for **CRYPT** in config.env file.
-
------
