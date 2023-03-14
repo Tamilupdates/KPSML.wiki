@@ -272,12 +272,12 @@ heroku logs -t
 ![Step 5](https://graph.org/file/ea4d55d12d2d7fb45e24b.png)
 
 3. Remove commit id from raw link to be able to change variables without updating the CONFIG_FILE_URL in secrets. Should be in this form: https://gist.githubusercontent.com/username/gist-id/raw/config.env
-   - Before: https://gist.githubusercontent.com/Tamilupdates/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/19ba5ab5eb43016422193319f28bc3c7dfb60f25/config.env
-   - After: https://gist.githubusercontent.com/Tamilupdates/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/config.env
+   - Before: https://gist.githubusercontent.com/tamilupdates/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/19ba5ab5eb43016422193319f28bc3c7dfb60f25/config.env
+   - After: https://gist.githubusercontent.com/tamilupdates/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/config.env
 
 4. Add all your private files in this branch or use variables links in `config.env`.
 
-5. After adding all the above Required Variables go to Github Actions tab in your repository.
+5. After adding all the above Required Variables go to GitHub Actions tab in your repository.
    - Select Manually Deploy to Heroku workflow as shown below:
 
 ![Select Manual Deploy](https://graph.org/file/fb1a396acef1aa97b7853.png)
