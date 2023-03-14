@@ -272,8 +272,8 @@ heroku logs -t
 ![Step 5](https://graph.org/file/ea4d55d12d2d7fb45e24b.png)
 
 3. Remove commit id from raw link to be able to change variables without updating the CONFIG_FILE_URL in secrets. Should be in this form: https://gist.githubusercontent.com/username/gist-id/raw/config.env
-   - Before: https://gist.githubusercontent.com/codewithweeb/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/19ba5ab5eb43016422193319f28bc3c7dfb60f25/config.env
-   - After: https://gist.githubusercontent.com/codewithweeb/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/config.env
+   - Before: https://gist.githubusercontent.com/Tamilupdates/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/19ba5ab5eb43016422193319f28bc3c7dfb60f25/config.env
+   - After: https://gist.githubusercontent.com/Tamilupdates/8cce4a4b4e7f4ea47e948b2d058e52ac/raw/config.env
 
 4. Add all your private files in this branch or use variables links in `config.env`.
 
