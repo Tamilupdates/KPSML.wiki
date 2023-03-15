@@ -93,6 +93,17 @@ Then add emails from emails.txt to Google Group, after that add this Google Grou
 python3 add_to_team_drive.py -d SharedTeamDriveSrcID
 ```
 
+- You may check your team drive in order to see whether the service accounts are added or not. If it’s added by 100 people, then it works. You can check the members too.
+
+#### Make Index Listing with Bhadoo
+https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index
+
+– Go to dash.cloudflare.com
+
+– Create Index Workers
+
+– Copy Paste Index Code.txt
+
 ### 3. Combined all SA (Service Accounts)
 
 - Combined all SAs (Service Account) Credential in one note.txt by copy paste
