@@ -92,28 +92,26 @@ Then add emails from emails.txt to Google Group, after that add this Google Grou
 ```
 python3 add_to_team_drive.py -d SharedTeamDriveSrcID
 ```
-
 - You may check your team drive in order to see whether the service accounts are added or not. If it’s added by 100 people, then it works. You can check the members too.
 
 #### Make Index Listing with Bhadoo
 https://gitlab.com/ParveenBhadooOfficial/Google-Drive-Index
 
-– Go to dash.cloudflare.com
+- Go to https://dash.cloudflare.com
 
-– Create Index Workers
+- Create Index Workers
 
-– Copy Paste Index Code.txt
+- Copy Paste Index Code.txt
 
 ### 3. Combined all SA (Service Accounts)
 
-- Combined all SAs (Service Account) Credential in one note.txt by copy paste
+- Combined all SA (Service Accounts) Credential in one combined.txt by copy paste
 
 - Open CMD from accounts folder then Copy Paste this code
 
 ```
 copy 0.json + 1.json + 2.json + 3.json + 4.json + 5.json + 6.json + 7.json + 8.json + 9.json + 10.json + 11.json + 12.json + 13.json + 14.json + 15.json + 16.json + 17.json + 18.json + 19.json + 20.json + 21.json + 22.json + 23.json + 24.json + 25.json + 26.json + 27.json + 28.json + 29.json + 30.json + 31.json + 32.json + 33.json + 34.json + 35.json + 36.json + 37.json + 38.json + 39.json + 40.json + 41.json + 42.json + 43.json + 44.json + 45.json + 46.json + 47.json + 48.json + 49.json + 50.json + 51.json + 52.json + 53.json + 54.json + 55.json + 56.json + 57.json + 58.json + 59.json + 60.json + 61.json + 62.json + 63.json + 64.json + 65.json + 66.json + 67.json + 68.json + 69.json + 70.json + 71.json + 72.json + 73.json + 74.json + 75.json + 76.json + 77.json + 78.json + 79.json + 80.json + 81.json + 82.json + 83.json + 84.json + 85.json + 86.json + 87.json + 88.json + 89.json + 90.json + 91.json + 92.json + 93.json + 94.json + 95.json + 96.json + 97.json + 98.json + 99.json combined.txt
 ```
-
 - `In Notepad:` Ctrl + F , Replace “}” with “},”
 
 - Copy Paste SA credentials replace to {}
@@ -121,6 +119,7 @@ copy 0.json + 1.json + 2.json + 3.json + 4.json + 5.json + 6.json + 7.json + 8.j
 - Save INDEX URL
 
 ------
+
 
 # Deploying on VPS
 
